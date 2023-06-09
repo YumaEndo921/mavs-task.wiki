@@ -1,1 +1,1 @@
-Welcome to the mavs-task wiki!
+課題メモアプリの画面仕様書です。
